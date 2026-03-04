@@ -1,0 +1,45 @@
+# =========================
+# Build results
+# =========================
+
+bin/
+obj/
+
+# Rider
+.idea/
+
+# VSCode
+.vscode/
+
+# User-specific files
+*.user
+*.suo
+*.userprefs
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+packages/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Test results
+TestResults/
+
+# dotnet
+*.deps.json
+*.runtimeconfig.json
+
+# JetBrains Rider
+*.DotSettings.user
+
+### Local dependencies ##
+lib/*.dll
